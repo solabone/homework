@@ -1,5 +1,6 @@
 ### Zadanie 1
 ![Adminka](zabbix_adm.png)
+```shell
 apt install postgresql
 wget https://repo.zabbix.com/zabbix/8.0/release/ubuntu/pool/main/z/zabbix-release/zabbix-release_latest_8.0+ubuntu26.04_all.deb
 dpkg -i zabbix-release_latest_8.0+ubuntu26.04_all.deb
@@ -12,6 +13,7 @@ sed -i 's/# DBPassword=/DBPassword=123456789/g' /etc/zabbix/zabbix_server.conf
 sudo a2enmod proxy proxy_fcgi
 systemctl restart zabbix-server zabbix-agent apache2 php8.5-fpm
 systemctl enable zabbix-server zabbix-agent apache2 php8.5-fpm
+```
 ### Zadanie 2
 ![Hosts](Hosts.png)
 ![Log](Log.png)
