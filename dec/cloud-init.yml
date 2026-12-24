@@ -1,0 +1,11 @@
+#cloud-config
+users:
+  - name: vbox3
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    shell: /bin/bash
+    ssh_authorized_keys:
+      - ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCuFcSvfNtCvDvd5gj2UZIQnhHXelmnc8KNlBpyexwEhu86n89wJwq7LLe+LKKi8RC58abY/4d5KG2jgUaDuYR+LMQF2vMxRIReC0LKnmU1f0tFile1nzD2OdiTajW4lhaunn3zkWcr1CUYgutM9zo1RO/SptI4/L+DKg2SoEBBHO6mErEJfJXjmQhg97a6LNJjA/dYiKEuweg8tG+GNaujfpg3fENQpdMR0MmGIKh/iv6pvNZ8VMCg33CLdIa1QKVNQpfydwmPaWruw1pDm/AHCdwMb3Tw8U7xsl7eiKh3mxPGAFro+qZ0IVSC9d646c0+/oiO2XE6SXmaqeyld4Jt
+
+package_update: true
+packages:
+  - nginx
